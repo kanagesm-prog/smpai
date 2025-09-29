@@ -1,0 +1,5 @@
+{
+  "name": "Social Poster AI",
+  "description": "Generate 10-15 stunning social media posters from your images. Upload 1-5 images, provide a prompt, and let AI create a variety of poster designs for you using Gemini.",
+  "requestFramePermissions": []
+}
